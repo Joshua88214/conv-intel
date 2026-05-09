@@ -1,0 +1,31 @@
+{
+  "name": "conv-intel",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "test:eval": "tsx scripts/eval-determinism-check.ts",
+    "migrate:latest": "node scripts/migrate.js",
+    "seed:prompts": "tsx scripts/seed-prompts.ts",
+    "prompts:promote": "tsx scripts/promote-prompt.ts",
+    "replay": "tsx scripts/replay.ts",
+    "scoring:diff": "tsx scripts/scoring-diff.ts",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.5.0",
+    "tsx": "^4.16.0",
+    "vitest": "^1.6.0",
+    "@types/node": "^20.0.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "zod": "^3.23.0"
+    }
+  }
+}
